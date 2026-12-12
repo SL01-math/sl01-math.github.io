@@ -1,0 +1,43 @@
+name: Deploy Kodama
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Kodama
+        run: |
+          curl -fL https://github.com/kodama-community/kodama/releases/download/v1.4.0/kodama-v1.4.0-x86_64-unknown-linux-gnu.tar.gz -o kodama.tar.gz
+          tar -xzf kodama.tar.gz
+          sudo install -m 755 kodama /usr/local/bin/kodama
+
+      - name: Build website
+        run: |
+          mkdir -p assets
+          kodama build
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
