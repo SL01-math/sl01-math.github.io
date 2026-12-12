@@ -30,7 +30,7 @@ My research interests lie in Kähler geometry and its interactions with algebrai
 
 <block slug="ai" title="AI-Assisted Counterexamples" catalog="false" numbering="false">
 
-A collection of mathematical counterexamples discovered with the assistance of artificial intelligence. I have not thoroughly verified these results, and therefore I claim no authorship or academic credit for any of the content presented in this section."
+A collection of mathematical counterexamples discovered with the assistance of artificial intelligence. I have not thoroughly verified these results, and therefore I claim no authorship or academic credit for any of the content presented in this section.
 
 1. Unbounded potentials in nef classes on K3 surfaces. [PDF](/assets/counterexamples/K3_Unbounded_Potentials.pdf)
 
