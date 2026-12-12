@@ -1,10 +1,10 @@
 ---
-title: Songchen's homepage
+title: Homepage
 backlinks: false
 references: false
 ---
 
-Songchen Liu · PhD Student · [Imperial College London](https://www.imperial.ac.uk/mathematics/)
+Songchen Liu · PhD Student · [Imperial College London]
 
 My name is Songchen Liu. I am a PhD student at Imperial College London and a member of the [London School of Geometry and Number Theory](https://www.lsgnt-cdt.ac.uk/) (LSGNT), starting from September 2026.
 
