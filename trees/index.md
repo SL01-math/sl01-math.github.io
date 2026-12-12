@@ -8,9 +8,9 @@ Songchen Liu · PhD Student · [Imperial College London](https://www.imperial.ac
 
 My name is Songchen Liu. I am a PhD student at Imperial College London and a member of the [London School of Geometry and Number Theory](https://www.lsgnt-cdt.ac.uk/) (LSGNT), starting from September 2026.
 
-I received my bachelor's and master's degrees from Capital Normal University, where my master's thesis advisor was Liyou Zhang.
+I received my bachelor's and master's degrees from Capital Normal University.
 
-My research interests lie in complex geometry, pluripotential theory and their interactions with algebraic geometry.
+My research interests lie in Kähler geometry and its interactions with algebraic geometry.
 
 <block slug="pubs" title="Publications and Preprints" catalog="false" numbering="false">
 
